@@ -1,0 +1,28 @@
+## Visual Studio / .NET
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Uploaded runtime files
+lab10_PMS_API/wwwroot/uploads/*
+!lab10_PMS_API/wwwroot/uploads/.gitkeep
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# OS generated files
+Thumbs.db
+.DS_Store
